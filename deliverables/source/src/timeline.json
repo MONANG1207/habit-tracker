@@ -1,0 +1,84 @@
+{
+  "fps": 30,
+  "bpm": 120,
+  "framesPerBeat": 15,
+  "framesPerBar": 60,
+  "cuts": {
+    "30s": {
+      "durationFrames": 900,
+      "scenes": [
+        { "id": "hook", "from": 0, "duration": 120 },
+        { "id": "logo", "from": 120, "duration": 60 },
+        { "id": "onetap", "from": 180, "duration": 120 },
+        { "id": "types", "from": 300, "duration": 120 },
+        { "id": "consistency", "from": 420, "duration": 120 },
+        { "id": "score", "from": 540, "duration": 120 },
+        { "id": "journal", "from": 660, "duration": 120 },
+        { "id": "widgets", "from": 780, "duration": 60 },
+        { "id": "endcard", "from": 840, "duration": 60 }
+      ],
+      "sfx": [
+        { "frame": 15, "name": "tick", "gain": 0.65 },
+        { "frame": 30, "name": "tick", "gain": 0.72 },
+        { "frame": 45, "name": "tick", "gain": 0.8 },
+        { "frame": 60, "name": "pop", "gain": 0.85 },
+        { "frame": 75, "name": "riser", "gain": 0.65 },
+        { "frame": 120, "name": "impact", "gain": 0.9 },
+        { "frame": 122, "name": "chime", "gain": 0.55 },
+        { "frame": 165, "name": "whoosh", "gain": 0.55 },
+        { "frame": 225, "name": "tick", "gain": 0.9 },
+        { "frame": 240, "name": "streak_up", "gain": 0.85 },
+        { "frame": 285, "name": "whoosh", "gain": 0.5 },
+        { "frame": 315, "name": "tick", "gain": 0.85 },
+        { "frame": 330, "name": "pop", "gain": 0.85 },
+        { "frame": 345, "name": "tick", "gain": 0.85 },
+        { "frame": 360, "name": "pop", "gain": 0.85 },
+        { "frame": 405, "name": "whoosh", "gain": 0.55 },
+        { "frame": 435, "name": "tick", "gain": 0.5 },
+        { "frame": 445, "name": "tick", "gain": 0.55 },
+        { "frame": 455, "name": "tick", "gain": 0.6 },
+        { "frame": 465, "name": "tick", "gain": 0.65 },
+        { "frame": 475, "name": "pop", "gain": 0.7 },
+        { "frame": 525, "name": "whoosh", "gain": 0.55 },
+        { "frame": 600, "name": "chime", "gain": 0.9 },
+        { "frame": 615, "name": "pop", "gain": 0.75 },
+        { "frame": 645, "name": "whoosh", "gain": 0.55 },
+        { "frame": 675, "name": "shutter", "gain": 0.85 },
+        { "frame": 705, "name": "pop", "gain": 0.8 },
+        { "frame": 725, "name": "whoosh", "gain": 0.45 },
+        { "frame": 745, "name": "tick", "gain": 0.85 },
+        { "frame": 765, "name": "whoosh", "gain": 0.55 },
+        { "frame": 810, "name": "tick", "gain": 0.9 },
+        { "frame": 828, "name": "whoosh", "gain": 0.55 },
+        { "frame": 840, "name": "impact", "gain": 0.95 },
+        { "frame": 855, "name": "chime", "gain": 0.65 }
+      ]
+    },
+    "15s": {
+      "durationFrames": 450,
+      "scenes": [
+        { "id": "hook", "from": 0, "duration": 60 },
+        { "id": "onetap", "from": 60, "duration": 105 },
+        { "id": "types", "from": 165, "duration": 90 },
+        { "id": "score", "from": 255, "duration": 120 },
+        { "id": "endcard", "from": 375, "duration": 75 }
+      ],
+      "sfx": [
+        { "frame": 15, "name": "tick", "gain": 0.7 },
+        { "frame": 30, "name": "pop", "gain": 0.85 },
+        { "frame": 45, "name": "whoosh", "gain": 0.55 },
+        { "frame": 90, "name": "tick", "gain": 0.9 },
+        { "frame": 105, "name": "streak_up", "gain": 0.85 },
+        { "frame": 150, "name": "whoosh", "gain": 0.55 },
+        { "frame": 180, "name": "tick", "gain": 0.85 },
+        { "frame": 210, "name": "pop", "gain": 0.85 },
+        { "frame": 240, "name": "whoosh", "gain": 0.55 },
+        { "frame": 315, "name": "chime", "gain": 0.9 },
+        { "frame": 330, "name": "pop", "gain": 0.75 },
+        { "frame": 360, "name": "whoosh", "gain": 0.55 },
+        { "frame": 375, "name": "impact", "gain": 0.95 },
+        { "frame": 390, "name": "chime", "gain": 0.65 }
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TickStreak</string>
+    <string name="widget_small_label">TickStreak — Small</string>
+    <string name="widget_medium_label">TickStreak — Monthly Heatmap</string>
+    <string name="widget_wide_label">TickStreak — 4-Month Heatmap</string>
+</resources>

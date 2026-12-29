@@ -1,0 +1,24 @@
+# Android / Gradle build outputs & local config
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+local.properties
+.idea/
+*.iml
+*.hprof
+.cxx/
+
+# Remotion / Node dependencies & caches
+deliverables/source/node_modules/
+deliverables/source/.remotion/
+deliverables/source/dist/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
